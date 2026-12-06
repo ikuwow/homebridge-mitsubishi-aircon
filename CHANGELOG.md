@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/ikuwow/homebridge-mitsubishi-aircon/compare/v2.0.0...v2.1.0) (2026-12-06)
+
+
+### Features
+
+* support Node.js 26 ([#14](https://github.com/ikuwow/homebridge-mitsubishi-aircon/issues/14)) ([0495391](https://github.com/ikuwow/homebridge-mitsubishi-aircon/commit/0495391819cb8b627ce79b442bf991b80e4b1014))
+
 ## [2.0.0](https://github.com/ikuwow/homebridge-mitsubishi-aircon/compare/v2.0.0-alpha.1...v2.0.0) (2026-05-07)
 
 
