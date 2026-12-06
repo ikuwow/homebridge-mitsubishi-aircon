@@ -17,13 +17,15 @@ jobs:
       fail-fast: false
       matrix:
         # homebridge v2 requires Node.js >= 22, so the Node 20 + v2 combo
-        # is intentionally omitted.
+        # is intentionally omitted. homebridge v1 declares Node.js up to
+        # ^24, so the Node 26 + v1 combo is omitted for the same reason.
         include:
           - { node-version: '20.x', homebridge-version: '^1.8.0' }
           - { node-version: '22.x', homebridge-version: '^1.8.0' }
           - { node-version: '24.x', homebridge-version: '^1.8.0' }
           - { node-version: '22.x', homebridge-version: '^2.0.0' }
           - { node-version: '24.x', homebridge-version: '^2.0.0' }
+          - { node-version: '26.x', homebridge-version: '^2.0.0' }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
