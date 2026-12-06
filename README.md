@@ -25,7 +25,7 @@ assignment with no HAP-layer effect), so v1.x behavior is unchanged.
 ## Requirements
 
 - Homebridge `^1.8.0 || ^2.0.0`
-- Node.js `^20 || ^22 || ^24`
+- Node.js `^20 || ^22 || ^24 || ^26`
 
 ## Installation
 
